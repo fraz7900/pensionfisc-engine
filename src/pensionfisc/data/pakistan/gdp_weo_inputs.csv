@@ -1,0 +1,8 @@
+fiscal_year,nominal_gdp_pkr_bn,weo_real_growth_pct,weo_cpi_pct,source
+2025,113807.399205117,3.2,4.5,"World Bank WDI NY.GDP.MKTP.CN (Pakistan, 2025, fiscal year to June); IMF WEO via DataMapper (NGDP_RPCH, PCPIPCH)"
+2026,,3.6,7.1,IMF WEO via DataMapper
+2027,,3.5,9.9,IMF WEO via DataMapper
+2028,,4.3,7.0,IMF WEO via DataMapper
+2029,,4.5,6.5,IMF WEO via DataMapper
+2030,,4.5,6.5,IMF WEO via DataMapper
+2031,,4.5,6.5,IMF WEO via DataMapper

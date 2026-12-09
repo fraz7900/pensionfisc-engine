@@ -1,0 +1,9 @@
+# Published sources only (see AUDIT.md, "Data rules")
+*.xlsx
+__pycache__/
+*.egg-info/
+.coverage
+.pytest_cache/
+dist/
+
+.venv/

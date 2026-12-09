@@ -1,0 +1,28 @@
+fiscal_year,series,total_pkr_mn,military_pkr_mn,civil_pkr_mn,federal_pension_fund_pkr_mn,pension_increase_provision_pkr_mn,source_file,note
+FY2013-14,actual,180202,,,,,fiscal_operations/FY2013-14_july_june.pdf,Superannuation Allowances & Pension (federal)
+FY2015-16,actual,222519,,,,,fiscal_operations/FY2015-16_july_june.pdf,
+FY2016-17,actual,303766,,,,,fiscal_operations/FY2016-17_july_june.pdf,
+FY2017-18,actual,333675,,,,,fiscal_operations/FY2017-18_july_june.pdf,
+FY2018-19,actual,392870,,,,,fiscal_operations/FY2018-19_july_june.pdf,
+FY2019-20,actual,447314,,,,,fiscal_operations/FY2019-20_july_june.pdf,
+FY2019-20,budget_estimate,421000,327088,93912,,,budget/Budget_in_Brief_2020_21_jang.pdf,
+FY2019-20,revised_estimate,463419,354939,108480,,,budget/Budget_in_Brief_2020_21_jang.pdf,
+FY2020-21,actual,440085,,,,,fiscal_operations/FY2020-21_july_june.pdf,provisional; classification differs from FY20 superannuation line
+FY2020-21,budget_estimate,470000,359000,111000,,,budget/Budget_in_Brief_2021_22.pdf,
+FY2020-21,revised_estimate,480000,360000,120000,,,budget/Budget_in_Brief_2021_22.pdf,
+FY2021-22,actual,541862,,,,,fiscal_operations/FY2021-22_july_june.pdf,
+FY2021-22,budget_estimate,480000,360000,120000,,,budget/Budget_in_Brief_2022_23.pdf,
+FY2021-22,revised_estimate,540000,404000,136000,,,budget/Budget_in_Brief_2022_23.pdf,
+FY2022-23,actual,666325,,,,,fiscal_operations/FY2022-23_july_june.pdf,
+FY2022-23,budget_estimate,609000,395000,125000,10000,79000,budget/Budget_in_Brief_2022_23.pdf,
+FY2022-23,revised_estimate,609000,446378,162622,,,budget/Budget_in_Brief_2023_24.pdf,
+FY2023-24,actual,807841,,,,,fiscal_operations/FY2023-24_july_june.pdf,
+FY2023-24,budget_estimate,801000,563000,228000,10000,,budget/Budget_in_Brief_2023_24.pdf,
+FY2023-24,revised_estimate,821000,583000,228000,10000,,budget/Budget_in_Brief_2024_25.pdf,
+FY2024-25,actual,910895,,,,,fiscal_operations/FY2024-25_july_june.pdf,
+FY2024-25,budget_estimate,1014000,662000,220000,10000,122000,budget/Budget_in_Brief_2024_25.pdf,
+FY2024-25,revised_estimate,1014000,676075,234000,10000,93925,budget/Budget_in_Brief_2025_26.pdf,
+FY2025-26,actual_provisional,1001603,,,,,fiscal_operations/FY2025-26_july_june.pdf,provisional
+FY2025-26,budget_estimate,1055000,742000,243000,4300,65700,budget/Budget_in_Brief_2025_26.pdf,
+FY2025-26,revised_estimate,1055000,742000,243000,4300,65700,budget/Budget_in_Brief_2026_27.pdf,
+FY2026-27,budget_estimate,1169000,822000,272500,10000,64500,budget/Budget_in_Brief_2026_27.pdf,also: Pension Fund 70000; ADB Pension DLI based grant 15

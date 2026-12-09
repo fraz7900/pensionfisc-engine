@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pensionfisc"
+version = "0.0.1"
+description = "Open-source toolkit for costing public pension reform in developing economies"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "Fraz Ahmed" }]
+dependencies = ["pyyaml>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pensionfisc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=pensionfisc --cov-report=term-missing"

@@ -1,0 +1,23 @@
+effective_date,increase_pct,base,differentiated_rates,applies_to_future_retirees,source_file,source_om
+2006-07-01,15,pension being drawn,"20% if retired before 1977-05-01",yes,circulars/pensionGrant.pdf,F.4(3)-Reg.6/2006 dated 30-06-2006
+2007-07-01,15,pension being drawn,"20% if retired before 1997-07-01",not stated,circulars/increaseInPension.pdf,F.4(2)-Reg.6/2007 dated 13-07-2007
+2008-07-01,20,pension being drawn,,not stated,circulars/Pension.pdf,F.4(1)-Reg.6/2008-808 dated 30-06-2008
+2009-07-01,15,net pension (pension being drawn),"20% if retired on/before 1999-06-30",yes,circulars/pension_order.pdf,F.4(1)-Reg.6/2009 dated 13-07-2009
+2010-07-01,15,net pension (pension being drawn),"20% if retired before 2001-12-01",yes,circulars/pensioners_increase.pdf,F.4(1)-Reg.6/2010-721 dated 05-07-2010
+2011-07-01,15,net pension,,yes,circulars/revised_pay_scale_2011.pdf (para 12(i)),F.1(5)-Imp/2011-419 dated 04-07-2011
+2012-07-01,20,net pension,,yes,circulars/pension_order_2012.pdf,F.4(1)-Reg.6/2012-1144 dated 02-07-2012
+2013-07-01,10,net pension (minus medical allowance),,yes,circulars/GrantOfIncreasePension_2013.pdf,F.4(1)-Reg.6/2013-1375 dated 16-07-2013
+2014-07-01,10,net pension (minus medical allowance),,yes,circulars/circular_07072014-1.pdf,F.4(1)-Reg.6/2014 dated 07-07-2014
+2015-07-01,7.5,net pension (minus medical allowance),,yes (20% of 2012 discontinued for new retirees),circulars/circular_07072015_pensioners.pdf,F.4(1)-Reg.6/2015-697 dated 07-07-2015
+2016-07-01,10,net pension (minus medical allowance),"25% for pensioners aged 85+",yes (2013 and 2014 increases discontinued for new retirees),circulars/Grant_of_Increase_Pension_2016.pdf,F.4(1)-Reg.6/2016-870 dated 01-07-2016
+2017-07-01,10,net pension (minus medical allowance),,yes,circulars/Grant_of_Increase_Pension_2017.pdf,F.4(1)-Reg.6/2017-831 dated 03-07-2017
+2018-07-01,10,net pension (minus medical allowance),,yes,circulars/circular_03072018_1.pdf,F.4(1)-Reg.6/2018-663 dated 03-07-2018
+2019-07-01,10,net pension (minus medical allowance),,yes,circulars/circular_15072019.pdf,F.4(1)-Reg.6/2019-838 dated 15-07-2019
+2020-07-01,0,,no increase O.M. found for 2020,,,
+2021-07-01,10,net pension (minus medical allowance),,yes,circulars/circular_08072021_2.pdf,dated 08-07-2021
+2022-04-01,10,net pension (minus medical allowance),,yes,circulars/circular_14042022_2.pdf,F.4(1)-Reg.6/2022 dated 14-04-2022
+2022-07-01,15,net pension (replaces the 10% of 2022-04-01; i.e. +5pp),"previous five 10% increases (2016-2019, 2021) cease for retirements on/after 2022-07-01",yes,circulars/circular_01072022_1.pdf,F.4(1)-Reg.6/2022-486 dated 01-07-2022
+2023-07-01,17.5,net pension (minus medical allowance),,yes,circulars/circular_05072023_2.pdf,dated 05-07-2023
+2024-07-01,15,net pension (minus medical allowance),,yes,circulars/circular_10072024_2.pdf,F.4(1)-Reg.6/2023 dated 10-07-2024
+2025-07-01,7,net pension,,see pension_clarification_05082025.pdf (baseline for new retirees),circulars/pension_increase_2025.pdf,dated 07-07-2025
+2026-07-01,7,baseline pension,"2022 (15%) and 2025 (7%) increases remain admissible to those retiring on/after 2026-07-01",yes,circulars/circular_29072026.pdf,4(1)/REG.6/2026 dated 29-07-2026

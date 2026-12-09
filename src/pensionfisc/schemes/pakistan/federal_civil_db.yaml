@@ -1,0 +1,253 @@
+# Pakistan federal civil-service defined-benefit pension (archetype A).
+# Each rule is a list of versions. A version applies from `effective_from` (inclusive) until the next version.
+# `test` says what the effective date is compared with (the event that triggers the rule).
+# `source_type`: primary = Finance Division O.M. read in full; secondary = published report describing the law.
+scheme: pakistan_federal_civil_db
+country: PAK
+archetype: A
+disclaimer: Illustrative calibration from public sources; not an official estimate of the Government of Pakistan.
+
+rules:
+  max_replacement_rate:
+    test: retirement_date
+    versions:
+      - effective_from: 1977-01-01
+        value: 0.70
+        source: Liberalized Pension Rules 1977, rule 4(b) as substituted (Compendium of Pension Rules and Orders 2018, Finance Division, Chapter IV) - 70% of average emoluments at 30 years, scale of 7/300 per completed year from 10 years
+        source_type: primary
+
+  full_service_years:
+    test: retirement_date
+    versions:
+      - effective_from: 1977-01-01
+        value: 30
+        source: Liberalized Pension Rules 1977, rule 4(b) as substituted (Compendium of Pension Rules and Orders 2018, Finance Division, Chapter IV) - 70% of average emoluments at 30 years, scale of 7/300 per completed year from 10 years
+        source_type: primary
+
+  min_qualifying_service_years:
+    test: retirement_date
+    versions:
+      - effective_from: 1977-01-01
+        value: 10
+        source: Liberalized Pension Rules 1977, rule 4(b) as substituted (Compendium of Pension Rules and Orders 2018, Finance Division, Chapter IV) - 70% of average emoluments at 30 years, scale of 7/300 per completed year from 10 years
+        source_type: primary
+
+  voluntary_retirement_min_service_years:
+    test: retirement_date
+    versions:
+      - effective_from: 1975-01-04
+        value: 25
+        source: Finance Division O.M. F.No.1(1)R-6/2018 dated 16.04.2024 (Article 465-B CSR; 25 years qualifying service, 3 months notice)
+        source_type: primary
+
+  superannuation_age:
+    test: retirement_date
+    versions:
+      - effective_from: 1977-01-01
+        value: 60
+        source: World Bank (2020), Table 1 (eligibility for full pension at age 60)
+        source_type: secondary
+
+  averaging_months:
+    # 1 = last month's pensionable emoluments (final pay).
+    test: retirement_date
+    versions:
+      - effective_from: 1977-01-01
+        value: 1
+        source: World Bank (2020), Table 1 (reference wage = member's final month of pay)
+        source_type: secondary
+      - effective_from: 2025-01-01
+        value: 24
+        source: Finance Division O.M. F.No.9(3)R-6/2024-401 dated 01.01.2025 (average of pensionable emoluments drawn during last 24 months)
+        source_type: primary
+
+  voluntary_retirement_reduction_per_year:
+    # Flat reduction of gross pension per year (pro rata by completed months) between retirement and superannuation.
+    test: retirement_date
+    versions:
+      - effective_from: 1977-01-01
+        value: 0.0
+        source: World Bank (2020), p.11 (no adjustment for age of retirement)
+        source_type: secondary
+      - effective_from: 2024-09-10
+        value: 0.03
+        source: Finance Division O.M. F.No.9(3)R-6/2024-264 dated 10.09.2024 (Voluntary Retirement Penalties)
+        source_type: primary
+
+  voluntary_retirement_reduction_cap:
+    test: retirement_date
+    versions:
+      - effective_from: 1977-01-01
+        value: 0.0
+        source: World Bank (2020), p.11
+        source_type: secondary
+      - effective_from: 2024-09-10
+        value: 0.20
+        source: Finance Division O.M. F.No.9(3)R-6/2024-264 dated 10.09.2024
+        source_type: primary
+
+  max_commutation_share:
+    test: retirement_date
+    versions:
+      - effective_from: 1986-07-01
+        value: 0.50
+        source: O.M. F.10(3)-Reg.6/86(II) dated 01.07.1986, as cited in Compendium 2018 S.No.48
+        source_type: primary
+      - effective_from: 2001-12-01
+        value: 0.40
+        source: O.M. F.1(5)Imp/2001 dated 04.09.2001 para 16(b) (Compendium 2018 S.No.36)
+        source_type: primary
+      - effective_from: 2005-07-01
+        value: 0.35
+        source: O.M. 1(1)-Imp/2005 dated 01.07.2005, as cited in Compendium 2018 S.No.48
+        source_type: primary
+
+  commutation_restoration:
+    # true = the commuted portion is restored after the commutation period
+    test: payment_date
+    versions:
+      - effective_from: 1986-07-01
+        value: true
+        source: O.M. F.15(2)-Reg.6/2015-699 dated 07.07.2015 para 1 (restoration existed before 2001)
+        source_type: secondary
+      - effective_from: 2001-12-01
+        value: false
+        source: O.M. F.1(5)Imp/2001 dated 04.09.2001 para 16(e)
+        source_type: primary
+      - effective_from: 2015-07-07
+        value: true
+        source: O.M. F.15(2)-Reg.6/2015-699 dated 07.07.2015 (after the 2015 Supreme Court ruling) for retirements on/after 01.12.2001
+        source_type: primary
+
+  family_pension_rate:
+    # Share of the pensioner's gross or net pension, as the case may be.
+    test: event_date
+    versions:
+      - effective_from: 1983-10-23
+        value: 0.50
+        source: Finance Division O.M. F.No.2(3)-Reg.6/2010-786 dated 05.07.2010 (previous rate 50%)
+        source_type: primary
+      - effective_from: 2010-07-01
+        value: 0.75
+        source: Finance Division O.M. F.No.2(3)-Reg.6/2010-786 dated 05.07.2010
+        source_type: primary
+
+  family_pension_years_after_spouse:
+    # null = for life. Test date = date the family member becomes eligible (death/ineligibility of spouse).
+    test: event_date
+    versions:
+      - effective_from: 1983-10-23
+        value: null
+        source: Finance Division O.M. F.No.1(13)-Reg.6/83 dated 23.10.1983 as amended
+        source_type: secondary
+      - effective_from: 2024-09-10
+        value: 10
+        source: Finance Division O.M. F.No.9(3)R-6/2024-264 dated 10.09.2024; applicability per O.M. F.9(3)-Reg.6/2024-300 dated 10.10.2024 (only those becoming eligible on/after 10.09.2024); disabled/special children for life; children 10 years or to age 21, whichever is later
+        source_type: primary
+
+  indexation_method:
+    # compound: each increase is a % of the pension being drawn.
+    # baseline: each increase is a % of a fixed baseline pension and is kept as a separate amount.
+    test: increase_date
+    versions:
+      - effective_from: 1977-01-01
+        value: compound
+        source: annual increase O.M.s 2006-2024 (increase on pension being drawn / net pension); see data/pakistan/pension_increases_federal_2006_2026.csv
+        source_type: primary
+      - effective_from: 2025-01-01
+        value: baseline
+        source: Finance Division O.M. F.No.9(3)R-6/2024-403 dated 01.01.2025; baseline = net pension drawn on 30.06.2025 minus medical allowance per O.M. No.4(1)REG.6/2025 dated 07.07.2025
+        source_type: primary
+
+  minimum_pension_pkr_month:
+    test: payment_date
+    versions:
+      - effective_from: 2008-07-01
+        value: 2000
+        source: O.M. F.15(1)-Reg.6/2008 dated 02.07.2008, as cited in O.M. dated 05.07.2010
+        source_type: primary
+      - effective_from: 2010-07-01
+        value: 3000
+        source: O.M. F.15(1)-Reg.6/2010 dated 05.07.2010 (Compendium 2018 S.No.54)
+        source_type: primary
+      - effective_from: 2013-07-01
+        value: 5000
+        source: O.M. F.15(1)-Reg.6/2010-1375 dated 16.07.2013 (Compendium 2018 S.No.60)
+        source_type: primary
+      - effective_from: 2014-07-01
+        value: 6000
+        source: O.M. F.15(1)-Reg.6/2014 dated 07.07.2014 (Compendium 2018 S.No.61)
+        source_type: primary
+      - effective_from: 2018-07-01
+        value: 10000
+        source: O.M. F.15(1)-Reg.6/2018-644 dated 03.07.2018 (Compendium 2018 S.No.68); Rs15,000 for pensioners aged 75+ (not modelled)
+        source_type: primary
+      - effective_from: 2023-07-01
+        value: 12000
+        source: O.M. F.15(1)-Reg.6/2023 dated 05.07.2023
+        source_type: primary
+
+  minimum_family_pension_pkr_month:
+    test: payment_date
+    versions:
+      - effective_from: 2010-07-01
+        value: 2250
+        source: O.M. F.15(1)-Reg.6/2010 dated 05.07.2010 (Compendium 2018 S.No.54)
+        source_type: primary
+      - effective_from: 2013-07-01
+        value: 3750
+        source: O.M. dated 16.07.2013 (Compendium 2018 S.No.60)
+        source_type: primary
+      - effective_from: 2014-07-01
+        value: 4500
+        source: O.M. dated 07.07.2014 (Compendium 2018 S.No.61)
+        source_type: primary
+      - effective_from: 2018-07-01
+        value: 7500
+        source: O.M. dated 03.07.2018 (Compendium 2018 S.No.68)
+        source_type: primary
+      - effective_from: 2023-07-01
+        value: 9000
+        source: O.M. F.15(1)-Reg.6/2023 dated 05.07.2023
+        source_type: primary
+
+  medical_allowance_rate_bps1_15:
+    # share of net pension at retirement (frozen); for those retired before 01.07.2010, of pension drawn after the 2010 increases
+    test: retirement_date
+    versions:
+      - effective_from: 2010-07-01
+        value: 0.25
+        source: O.M. F.16(1)-Reg.6/2010-778 dated 05.07.2010; frozen per O.M. F.1(5)-Imp/2011-419 para 22 (Compendium 2018 S.No.148-149)
+        source_type: primary
+
+  medical_allowance_rate_bps16_22:
+    test: retirement_date
+    versions:
+      - effective_from: 2010-07-01
+        value: 0.20
+        source: O.M. F.16(1)-Reg.6/2010-778 dated 05.07.2010; frozen per O.M. F.1(5)-Imp/2011-419 para 22 (Compendium 2018 S.No.148-149)
+        source_type: primary
+
+  medical_allowance_multiplier:
+    test: payment_date
+    versions:
+      - effective_from: 2010-07-01
+        value: 1.0
+        source: O.M. F.16(1)-Reg.6/2010-778 dated 05.07.2010
+        source_type: primary
+      - effective_from: 2015-07-01
+        value: 1.25
+        source: 25% increase in medical allowance, SBP (2020) Special Section Table S1.3 row xiii; the 2015 pay O.M. is scanned and not yet read
+        source_type: secondary
+
+  multiple_pensions_allowed:
+    test: event_date
+    versions:
+      - effective_from: 1977-01-01
+        value: true
+        source: implied by O.M. F.No.9(3)R-6/2024-402 dated 01.01.2025 (amending existing instructions)
+        source_type: secondary
+      - effective_from: 2025-01-01
+        value: false
+        source: Finance Division O.M. F.No.9(3)R-6/2024-402 dated 01.01.2025 (one pension only; spouse's family pension excepted)
+        source_type: primary

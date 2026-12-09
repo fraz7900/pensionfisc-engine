@@ -1,0 +1,12 @@
+group,age_from,age_to,count,source
+25-45,25,45,1569,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+46-50,46,50,5694,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+51-55,51,55,14278,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+56-60,56,60,17689,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+61-65,61,65,39388,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+66-70,66,70,29805,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+71-75,71,75,21689,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+76-80,76,80,15263,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+81-85,81,85,8971,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+85-90,86,90,5274,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"
+above 90,91,94,5001,"KP Actuarial Valuation of the Pension Fund as at 30.06.2020 (Anwar Associates, 21.06.2021)"

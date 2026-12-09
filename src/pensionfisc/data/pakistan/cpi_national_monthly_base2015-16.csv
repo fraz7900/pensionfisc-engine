@@ -1,0 +1,88 @@
+year,month,index,method,source_file
+2019,7,123.86,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2019,8,125.89,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2019,9,126.86,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2019,10,129.16,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2019,11,130.9,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2019,12,130.45,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,1,133.04,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,2,131.64,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,3,131.69,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,4,130.59,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,5,131.01,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,6,132.08,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,7,135.38,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,8,136.23,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,9,138.32,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,10,140.67,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,11,141.83,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2020,12,140.86,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,1,140.56,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,2,143.09,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,3,143.61,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,4,145.09,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,5,145.24,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,6,144.82,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,7,146.76,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,8,147.61,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,9,150.74,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,10,153.61,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,11,158.18,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2021,12,158.16,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2022,1,158.78,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2022,2,160.61,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2022,3,161.88,published,CPI_Review_March_2023.pdf
+2022,4,164.5,published,CPI_Review_April_2023.pdf
+2022,5,165.23,published,CPI_Review_May_2023.pdf
+2022,6,175.71,published,CPI_Review_June_2023.pdf
+2022,7,183.35,published,Monthly_Review_July_2023.pdf
+2022,8,187.84,published,Monthly_Review_August_2023.pdf
+2022,9,185.68,published,Monthly_Review_September_2023.pdf
+2022,10,194.42,published,Monthly_Review_October_2023.pdf
+2022,11,195.89,published,CPI_Review_November_2023-1.pdf
+2022,12,196.86,published,CPI_Review_December_2023.pdf
+2023,1,202.53,published,CPI_Review_January_2024.pdf
+2023,2,211.28,published,CPI_Review_March_2023.pdf
+2023,3,219.14,published,CPI_Review_March_2023.pdf
+2023,4,224.41,published,CPI_Review_May_2023.pdf
+2023,5,227.96,published,Monthly-Review-May-2024.pdf
+2023,6,227.37,published,Monthly_Review_July_2023.pdf
+2023,7,235.23,published,Monthly_Review_July_2023.pdf
+2023,8,239.27,published,Monthly_Review_September_2023.pdf
+2023,9,244.05,published,Monthly_Review_September_2023.pdf
+2023,10,246.5,published,Monthly_Review_October_2024.pdf
+2023,11,253.15,published,Monthly_Review_November_2024.pdf
+2023,12,255.24,published,Monthly_Review_December_2024.pdf
+2024,1,259.92,published,Monthly-Review-January-2025.pdf
+2024,2,260.01,published,Monthly_Review_February_2025.pdf
+2024,3,264.46,published,Monthly_Review_March_2025.pdf
+2024,4,263.32,published,Monthly-Review-May-2024.pdf
+2024,5,254.78,published,Monthly-Review-May-2025.pdf
+2024,6,255.94,published,Monthly-Review-June-2025.pdf
+2024,7,261.32,published,Monthly-Review-July-2025.pdf
+2024,8,262.32,published,CPI_Review_August_2024.pdf
+2024,9,260.96,published,Monthly_Review_October_2024.pdf
+2024,10,264.17,published,Monthly_Review_October_2024.pdf
+2024,11,265.46,published,Monthly_Review_November_2024.pdf
+2024,12,265.63,published,Monthly_Review_December_2024.pdf
+2025,1,266.17,published,Monthly_Review_February_2025.pdf
+2025,2,263.95,published,Monthly_Review_March_2025.pdf
+2025,3,266.29,published,Monthly_Review_March_2025.pdf
+2025,4,264.06,published,Monthly-Review-May-2025.pdf
+2025,5,263.6,published,Monthly-Review-May-2026.pdf
+2025,6,264.22,published,Monthly-Review-June-2026.pdf
+2025,7,271.94,published,Monthly-Review-July-2026.pdf
+2025,8,270.35,published,Monthly-Review-August-2026-1.pdf
+2025,9,276.01,published,Monthly-Review-September2026.pdf
+2025,10,280.66,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2025,11,281.78,derived: 0.6015*Urban + 0.3985*Rural,CpI-Urban/RPI-Gropwise-Cumulative-Indices.pdf
+2025,12,280.53,published,Monthly-Review-January-2026-1.pdf
+2026,1,281.62,published,Monthly-Review-January-2026-1.pdf
+2026,2,282.39,published,Monthly-Review-March-2026.pdf
+2026,3,285.73,published,Monthly-Review-March-2026.pdf
+2026,4,292.81,published,Monthly-Review-May-2026.pdf
+2026,5,294.34,published,Monthly-Review-May-2026.pdf
+2026,6,293.47,published,Monthly-Review-June-2026.pdf
+2026,7,296.97,published,Monthly-Review-July-2026.pdf
+2026,8,300.5,published,Monthly-Review-September2026.pdf
+2026,9,304.33,published,Monthly-Review-September2026.pdf
